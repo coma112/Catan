@@ -1,0 +1,8 @@
+H:\programozás\c#\CatanTerv\bin\Debug\CatanTerv.exe.config
+H:\programozás\c#\CatanTerv\bin\Debug\CatanTerv.exe
+H:\programozás\c#\CatanTerv\bin\Debug\CatanTerv.pdb
+H:\programozás\c#\CatanTerv\obj\Debug\CatanTerv.csproj.AssemblyReference.cache
+H:\programozás\c#\CatanTerv\obj\Debug\CatanTerv.csproj.CoreCompileInputs.cache
+H:\programozás\c#\CatanTerv\obj\Debug\CatanTerv.exe
+H:\programozás\c#\CatanTerv\obj\Debug\CatanTerv.pdb
+H:\programozás\c#\CatanTerv\obj\Debug\CatanTerv.exe.config
